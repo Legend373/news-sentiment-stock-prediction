@@ -8,3 +8,5 @@ nltk
 spacy
 pyLDAvis
 gensim
+textblob
+pearsonr
